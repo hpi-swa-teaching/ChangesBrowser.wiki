@@ -11,7 +11,7 @@ The Changes Browser tool can be used to undo several changes on methods or class
 5. go to the path where you cloned the repository and select the subdirectory called "_packages_"
 6. open the created repository in the monticello browser
 7. load "_BaselineOfChanges_", "_Changes-Core_" and "_Changes-Tests_" in your squeak image
-8. open our Changes Browser by "do it" `_ChangesBrowser open_` in workspace
+8. open our Changes Browser by "do it" `ChangesBrowser open` in workspace
 
 
 For more information we provide to different wikis:
