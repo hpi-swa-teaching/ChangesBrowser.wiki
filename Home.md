@@ -1,6 +1,6 @@
 # Welcome to the Changes Browser wiki!
 
-The Changes Browser tool can be used to undo several changes in your squeak image and is planned to substitute or supplement the existing recover changes tool.
+The Changes Browser tool can be used to undo several changes on methods or classes in your squeak image and is planned to substitute or supplement the existing recover changes tool.
 
 ### How can you use our Changes Browser in your squeak image:
 
