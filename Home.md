@@ -1,6 +1,8 @@
 # Welcome to the Changes Browser wiki!
 
-We provide to different wikis: one for [Users](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki), where we explain how and in which cases you can use our tool and another one for [Developers](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Developer-wiki), where you will find several implementation details and explanations.
+We provide to different wikis:
+* one for [Users](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki), where we explain how and in which cases you can use our tool and 
+* another one for [Developers](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Developer-wiki), where you will find several implementation details and explanations.
 
 The Changes Browser tool can be used to undo several changes in your squeak image and is planned to substitute or supplement the existing recover changes tool.
 
