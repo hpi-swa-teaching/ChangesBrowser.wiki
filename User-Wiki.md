@@ -4,9 +4,11 @@ This wiki is used to explain how you can use all functions of our tool.
 
 ### Genereal Explanations
 
-* **left list in our Tool** - The left list in our tool shows all snapshots or quits ever performed by this image. We import them from the changefile of this image.
+* **left list in our Tool:**
+The left list in our tool shows all snapshots or quits ever performed by this image. We import them from the changefile of this image.
 
-* **snapshot entry** - A snapshot entry saves the state of the image at a fixed moment. If you select a snapshot in our tool you can see all changes, which are made at the image since the moment the selected snapshot was taken. You can create snapshots manually by selecting the "_save_" command in the world menu.
+* **snapshot entry:**
+A snapshot entry saves the state of the image at a fixed moment. If you select a snapshot in our tool you can see all changes, which are made at the image since the moment the selected snapshot was taken. You can create snapshots manually by selecting the "_save_" command in the world menu.
 
 * **quit entry** - A quit entry does have the same functionality like a snapshot. The name is different because it was created with the "_save and quit_" command in the world menu.
 
