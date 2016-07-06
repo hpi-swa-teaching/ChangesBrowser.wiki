@@ -1,8 +1,8 @@
-## Welcome to the our User Wiki!
+## Welcome to our User Wiki!
 
-This wiki is used to explain how you can use all functions of our tool.
+This wiki is used to explain you how to use all functions of our tool.
 
-### Genereal Explanations
+### Genereal Explanations 
 
 * **left list in our Tool:**
 The left list in our tool shows all snapshots or quits ever performed by this image. We import them from the changefile of this image.
