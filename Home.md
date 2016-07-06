@@ -3,7 +3,7 @@
 There are two different wikis: one for users and one for developers.
 
 ## User wiki
-The Changes Browser tool can be used to undo several changes in your squeak image and is planned to substitute or supplement the recover changes tool. To use our tool you have to do the following steps:
+The Changes Browser tool can be used to undo several changes in your squeak image and is planned to substitute or supplement the recover changes tool. The following steps have to be executed to be able to use our tool:
 
 1. clone this repository: _https://github.com/HPI-SWA-Teaching/SWT16-Project-09.git_
 2. open the monticello browser in your squeak image
