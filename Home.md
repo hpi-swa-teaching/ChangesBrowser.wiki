@@ -15,5 +15,5 @@ The Changes Browser tool can be used to undo several changes on methods or class
 
 
 For more information we provide to different wikis:
-* one for [Users](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki), where we explain how and in which cases you can use our tool
-* one for [Developers](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Developer-wiki), where you will find several implementation details and explanations.
+* one for **[Users](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)**, where we explain how and in which cases you can use our tool
+* one for **[Developers](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Developer-wiki)**, where you will find several implementation details and explanations.
