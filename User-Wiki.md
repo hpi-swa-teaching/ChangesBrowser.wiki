@@ -78,4 +78,4 @@ Execute these steps:
 5. enjoy your new "old" image
 
 
-These were the core functions of our tool. We hope that it will simplify your yousage of squeak and spare moments of frustration and sadness. If you are interested in the way our tool works just take a look at our [Developer Wiki]
+These were the core functions of our tool. We hope that it will simplify your yousage of squeak and spare moments of frustration and sadness. If you are interested in the way our tool works just take a look at our **[Developer Wiki](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Developer-wiki)**.
