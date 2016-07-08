@@ -1,4 +1,4 @@
-# Welcome to the Changes Browser wiki!
+# Welcome to the Changes Browser Wiki!
 
 The Changes Browser tool can be used to undo several changes on methods or classes in your squeak image and is planned to substitute or supplement the existing recover changes tool.
 
