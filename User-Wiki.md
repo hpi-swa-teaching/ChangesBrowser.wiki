@@ -28,12 +28,14 @@ The workspace at the bottom of our tool window shows the changes, which are made
 
 ### Reset a method to an earlier version
 * **Problem:**
+
 You made changes to a method and notice now, that you made a huge Mistake. You want to restore the changes at the method.
 If you exactly know when you implemented the state of the method, you want to be restored, you can do the followering steps:
 1. open our Changes Browser
 2. select the snapshot, which was taken after you implemented the method in the way you want it to be restored
 3. select the "_method: method x_" - entry on the right side (multiselection is possible)
 4. click "_restore selected changes_" button
+
 The selected methods are now reset to the selected implementation.
 
 If you do not know when you implemented the method in the way you want it to be again, you can search through all snapshots with our tool:
@@ -43,6 +45,7 @@ If you do not know when you implemented the method in the way you want it to be 
 4. you can see now all snapshots, which includes somewhere the string you inserted before
 5. you just have to search manually the snapshots for the state of the method youw want
 6. select the "_method: method x_" entry and push the "_restore selected changes_" button
+
 The selected methods are now reset to the selected implementation.
 
 Also you can still restore the changes at the methods with the old recover changes tool.
