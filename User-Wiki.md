@@ -28,7 +28,6 @@ The workspace at the bottom of our tool window shows the changes, which are made
 
 ### Reset a method to an earlier version
 * **Problem:**
-
 You made changes to a method and notice now, that you made a huge Mistake. You want to restore the changes at the method.
 
 
@@ -54,7 +53,6 @@ Also you can still restore the changes at the methods with the old recover chang
 
 ###Reset the image to an earlier state
 **Problem:**
-
 You made several changes at the image and now notice, that you screwed it all up. 
 
 Would it not be nice if you could select an earlier image state and restore every change made since this moment? It would be so we made it possible. Thereby methods and classes are restored or deleted, so you will get exactly the same image as it was at this moment. Execute the followering steps:
@@ -65,3 +63,13 @@ Would it not be nice if you could select an earlier image state and restore ever
 4. enjoy your new "old" image
 
 ###Reset the image to an exactly choosen time
+**Problem:**
+You want to undo all changes you made since an exactly choosen time.
+
+Execute these steps:
+
+1. open our tool
+2. click "_reset to time_" button
+3. enter the time you want to reset to, the template is '21 June 2016 2:29:00 pm'
+4. click "_reset to selected time_"
+5. enjoy your new "old" image
