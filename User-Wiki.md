@@ -51,3 +51,17 @@ You **do not** know the date and time you implemented the state of the method, y
 7. selected methods are now reset to the selected implementation
 
 Also you can still restore the changes at the methods with the old recover changes tool.
+
+###Reset the image to an earlier state
+**Problem:**
+
+You made several changes at the image and now notice, that you screwed it all up. 
+
+Would it not be nice if you could select an earlier image state and restore every change made since this moment? It would be so we made it possible. Thereby methods and classes are restored or deleted, so you will get exactly the same image as it was at this moment. Execute the followering steps:
+
+1. open our tool
+2. select the snapshot you want to be restored
+3. click "_reset to selected imgage state_"
+4. enjoy your new "old" image
+
+###Reset the image to an exactly choosen time
