@@ -30,7 +30,9 @@ The workspace at the bottom of our tool window shows the changes, which are made
 * **Problem:**
 
 You made changes to a method and notice now, that you made a huge Mistake. You want to restore the changes at the method.
-If you exactly know when you implemented the state of the method, you want to be restored, you can do the followering steps:
+
+
+You **do** know the date and time you implemented the state of the method, you want to be restored, do the followering steps:
 
 1. open our Changes Browser
 2. select the snapshot, which was taken after you implemented the method in the way you want it to be restored
@@ -38,7 +40,7 @@ If you exactly know when you implemented the state of the method, you want to be
 4. click "_restore selected changes_" button
 5. selected methods are now reset to the selected implementation
 
-If you do not know when you implemented the method in the way you want it to be again, you can search through all snapshots with our tool:
+You **do not** know the date and time you implemented the state of the method, you want to be restored, do the followering steps:
 
 1. open our tool
 2. click "_search image states_" button
