@@ -25,7 +25,7 @@ This entry appearce every time you perform an action with the "-do it_" command 
 * **bottom workspace:**
 The workspace at the bottom of our tool window shows the changes, which are made to method x in a selected "_method: method x_" entry.
 
-[go up](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
+[Startcof Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
 ### Reset a method to an earlier version
 * **Problem:**
@@ -53,7 +53,7 @@ You **do not** know the date and time you implemented the state of the method, y
 
 Also you can still restore the changes at the methods with the old recover changes tool.
 
-[go up](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
+[Startcof Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
 ###Reset the image to an earlier state
 **Problem:**
@@ -68,7 +68,7 @@ Execute the followering steps:
 3. click "_reset to selected imgage state_"
 4. enjoy your new "old" image
 
-[go up](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
+[Startcof Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
 ###Reset the image to an exactly choosen time
 **Problem:**
@@ -85,4 +85,5 @@ Execute these steps:
 
 These were the core functions of our tool. We hope that it will simplify your yousage of squeak and spare moments of frustration and sadness. If you are interested in the way our tool works just take a look at our **[Developer Wiki](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Developer-wiki)**.
 
-[go up](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
+[Startcof Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
+[Home](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki)
