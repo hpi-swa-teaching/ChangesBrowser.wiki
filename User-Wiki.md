@@ -82,8 +82,21 @@ Execute these steps:
 4. click "_reset to selected time_"
 5. enjoy your new "old" image
 
+[Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
+
+###Restore all unsaved changes
+**Problem:**
+You worked hours and hours on your super nice new squeak tool/programm. You close your image and then remember....you forgot to save. All your changes are deleted.
+
+You can restore all changes, which are not saved in the image by executing these steps:
+
+1. open our tool
+2. just click "_recover changes_" button
+3. all changes, which were done, but not saved to the image are recovered
+
+[Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
+
 
 These were the core functions of our tool. We hope that it will simplify your yousage of squeak and spare moments of frustration and sadness. If you are interested in the way our tool works just take a look at our **[Developer Wiki](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Developer-wiki)**.
-
-[Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)           
+      
 [Home](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki)
