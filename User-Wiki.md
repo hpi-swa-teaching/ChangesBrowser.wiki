@@ -1,8 +1,8 @@
 ## Welcome to our User Wiki!
 
-This wiki is used to explain you how to use all functions of our tool.
+This wiki explains how to use all functions of our tool.
 
-### Genereal Explanations 
+### General Explanations 
 
 * **left list in our Tool:**
 The left list in our tool shows all snapshots or quits ever performed by this image. We import them from the changefile of this image.
@@ -20,7 +20,7 @@ The right list in our tool shows all changes to methods and "_do it_" entries, w
 This entry in a snapshot shows a change to the method x. If you select this entry on the right list of our tool, you can see which changes were made in the workspace at the bottom.
 
 * **"_do it:_" entry:**
-This entry appearce every time you perform an action with the "-do it_" command in the image. It can help to find the change to a method you search, but is not relevant for your usage of the Changes Browser tool.
+This entry appears every time you perform an action with the "-do it_" command in the image. It can help to find the change to a method you search, but is not relevant for your usage of the Changes Browser tool.
 
 * **bottom workspace:**
 The workspace at the bottom of our tool window shows the changes, which are made to method x in a selected "_method: method x_" entry.
@@ -29,27 +29,27 @@ The workspace at the bottom of our tool window shows the changes, which are made
 
 ### Reset a method to an earlier version
 * **Problem:**
-You made changes to a method and notice now, that you made a huge Mistake. You want to restore the changes to the method.
+You made changes to a method and later notice that you made a huge mistake. You want to undo the changes to the method.
 
 
-You **do** know the date and time you implemented the state of the method, you want to be restored, do the followering steps:
+If you **do** know the date and time you implemented the state of the method that you want to restore:
 
-1. open our Changes Browser
-2. select the snapshot, which was taken before you implemented the method in the way you want it to be restored
-3. select the "_method: method x_" - entry on the right side (multiselection is possible if u want to restore several methods)
-4. click "_restore selected changes_" button
-5. selected methods are now reset to the selected implementation
+1. Open our Changes Browser.
+2. Select the snapshot, which was taken before you implemented the method in the way you want it to be restored.
+3. Select the "_method: method x_" - entry on the right side (multiselection is possible if u want to restore several methods).
+4. Click "_restore selected changes_" button.
+5. Selected methods are now reset to the selected implementation.
 
-You **do not** know the date and time you implemented the state of the method, you want to be restored, do the followering steps:
+If you **do not** know the date and time you implemented the state of the method that you want to restore:
 
-1. open our tool
-2. click "_search image states_" button
-3. insert the name of the method in the window
-4. you can see now all snapshots, which includes somewhere the string you inserted before
-5. you just have to search manually the snapshots for the state of the method you want
-6. select the "_method: method x_" entry and push the "_restore selected changes_" button
-7. selected methods are now reset to the selected implementation
-8. click "_Reset search_" button, which replaced "_Search image states_" button
+1. Open our tool.
+2. Click "_search image states_" button.
+3. Insert the name of the method in the window.
+4. You can see now all snapshots, which includes somewhere the string you inserted before.
+5. You just have to search manually the snapshots for the state of the method you want.
+6. Select the "_method: method x_" entry and push the "_restore selected changes_" button.
+7. Selected methods are now reset to the selected implementation.
+8. Click "_Reset search_" button, which replaced "_Search image states_" button.
 
 Also you can still restore the changes at the methods with the old recover changes tool.
 
@@ -57,46 +57,46 @@ Also you can still restore the changes at the methods with the old recover chang
 
 ###Reset the image to an earlier state
 **Problem:**
-You made several changes to the image and now notice, that you screwed it all up. 
+You made several changes to the image and notice that you screwed it all up. 
 
-Would it not be nice if you could select an earlier image state and restore every change made since this moment? It would be so we made it possible. Thereby methods and classes are restored or deleted, so you will get exactly the same image as it was at this moment.
+Would it not be nice if you could select an earlier image state and restore every change made since this moment? It would be so we made it possible. Thereby, methods and classes are restored or deleted, so you will get exactly the same image as it was at this moment.
 
-Execute the followering steps:
+Execute the following steps:
 
-1. open our tool
-2. select the snapshot you want to be restored
-3. click "_reset to selected imgage state_"
-4. enjoy your new "old" image
+1. Open our tool.
+2. Select the snapshot you want to be restored.
+3. Click "_reset to selected image state_".
+4. Enjoy your new "old" image.
 
 [Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
-###Reset the image to an exactly choosen time
+###Reset the image to a chosen time
 **Problem:**
-You want to undo all changes you made since an exactly choosen time.
+You want to undo all changes you made since a chosen time.
 
 Execute these steps:
 
-1. open our tool
-2. click "_reset to time_" button
-3. enter the time you want to reset to, the template is '21 June 2016 2:29:00 pm'
-4. click "_reset to selected time_"
-5. enjoy your new "old" image
+1. Open our tool.
+2. Click "_reset to time_" button.
+3. Enter the time you want to reset to, the format is '21 June 2016 2:29:00 pm'.
+4. Click "_reset to selected time_".
+5. Enjoy your new "old" image.
 
 [Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
 ###Restore all unsaved changes
 **Problem:**
-You worked hours and hours on your super nice new squeak tool/programm. You close your image and then remember....you forgot to save. All your changes are deleted.
+You worked hours and hours on your super nice new squeak tool/program. You close your image and then remember....you forgot to save. All your changes are deleted.
 
-You can restore all changes, which are not saved in the image by executing these steps:
+You can restore all changes which are not saved in the image by executing these steps:
 
-1. open our tool
-2. just click "_recover changes_" button
-3. all changes, which were done, but not saved to the image are recovered
+1. Open our tool.
+2. Just click "_recover changes_" button.
+3. All changes which were done, but not saved to the image, are recovered.
 
 [Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
 
-These were the core functions of our tool. We hope that it will simplify your yousage of squeak and spare moments of frustration and sadness. If you are interested in the way our tool works just take a look at our **[Developer Wiki](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Developer-wiki)**.
+These were the core functions of our tool. We hope that it will simplify your usage of Squeak and spare moments of frustration and sadness. If you are interested in the way our tool works just take a look at our **[Developer Wiki](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Developer-wiki)**.
       
 [Home](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki)
