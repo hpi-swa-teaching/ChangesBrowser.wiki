@@ -2,7 +2,7 @@
 
 The Changes Browser tool can be used to undo changes to methods or classes in your squeak image and is planned to substitute or supplement the existing Recover Changes tool.
 
-### How to use Changes Browser in your squeak image:
+## How to use Changes Browser in your squeak image:
 
 1. Clone this repository: _https://github.com/HPI-SWA-Teaching/SWT16-Project-09.git_
 2. Open the Monticello browser in your squeak image
