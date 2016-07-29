@@ -30,6 +30,7 @@ CHBrowserLogic implements the logic functionalities for our CHBrowser. The follo
 * _initialize_: initializes the CHBrowserLogic, therefore it passes the instance variables and creates new instance of CHChangeListModel
 * methods from _loading_ - category: loads all imagestate entries from changelog file and provides search function for these entries
 * methods from _updating_ - category: provide functionality to refresh and update the imagestate list
+* **all reset methods will soon be added here**
 
 
 
@@ -40,4 +41,12 @@ CHBrowserLogic implements the logic functionalities for our CHBrowser. The follo
 CHChangeListModel provides same functionalities like the old changeList class from old recover changes. Instead of open a list it passes/contains the changerecord entries of the changesFile. That's why we call it -Model. The following methods provide the main-functionalities:
 
 * _initialize_: initializes the instance variables as OrderedCollections and the filter mode
-* _ buildNewDisplayList_: writes the changerecord entries from the changesfile, which passes the choosen filter in the OrderedCollection displayList. 
+* _buildNewDisplayList_: writes the changerecord entries from the changesfile, which passes the choosen filter in the OrderedCollection displayList
+
+##CHImageStateListModel
+
+
+
+[Home](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki)
+
+[Home](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki)
