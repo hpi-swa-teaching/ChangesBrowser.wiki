@@ -1,8 +1,8 @@
-## Welcome to our User Wiki!
+# Welcome to the User Wiki of our Changes Browser!
 
 This wiki explains how to use all functions of our tool.
 
-### General Explanations 
+## General Explanations 
 
 * **left list in our Tool:**
 The left list in our tool shows all snapshots or quits ever performed by this image. We import them from the changefile of this image.
@@ -27,7 +27,12 @@ The workspace at the bottom of our tool window shows the changes, which are made
 
 [Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
-### Reset a method to an earlier version
+## How to use our filters
+
+*_all_ : shows every entry made in the changelog since moment of selected snapshot
+*_no doIt_ :tada: 
+
+## Reset a method to an earlier version
 * **Problem:**
 You made changes to a method and later notice that you made a huge mistake. You want to undo the changes to the method.
 
@@ -55,7 +60,7 @@ Also you can still restore the changes at the methods with the old recover chang
 
 [Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
-###Reset the image to an earlier state
+##Reset the image to an earlier state
 **Problem:**
 You made several changes to the image and notice that you screwed it all up. 
 
@@ -70,7 +75,7 @@ Execute the following steps:
 
 [Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
-###Reset the image to a chosen time
+##Reset the image to a chosen time
 **Problem:**
 You want to undo all changes you made since a chosen time.
 
@@ -84,7 +89,7 @@ Execute these steps:
 
 [Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
-###Restore all unsaved changes
+##Restore all unsaved changes
 **Problem:**
 You worked hours and hours on your super nice new squeak tool/program. You close your image and then remember....you forgot to save. All your changes are deleted.
 
