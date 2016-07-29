@@ -30,8 +30,9 @@ The workspace at the bottom of our tool window shows the changes, which are made
 ## How to use our filters
 
 * _all_: shows every entry made in the changelog since moment of selected snapshot
-* _no doIt_: every doIt-entry is removed from the left list
-* _method_: only method-entries are shown in the left list
+* _no doIt_: every doIt-entry is removed from the right list
+* _method_: only method-entries are shown in the right list
+* _selected Snapshot_: the right list only shows the entries made since the selected snapshot till next snapshot
 
 [Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
