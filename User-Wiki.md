@@ -29,8 +29,10 @@ The workspace at the bottom of our tool window shows the changes, which are made
 
 ## How to use our filters
 
-*_all_ : shows every entry made in the changelog since moment of selected snapshot
-*_no doIt_ :tada: 
+* _all_: shows every entry made in the changelog since moment of selected snapshot
+* _no doIt_: every doIt-entry is removed from the left list
+* _method_: only method-entries are shown in the left list
+
 
 ## Reset a method to an earlier version
 * **Problem:**
