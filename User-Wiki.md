@@ -33,6 +33,7 @@ The workspace at the bottom of our tool window shows the changes, which are made
 * _no doIt_: every doIt-entry is removed from the left list
 * _method_: only method-entries are shown in the left list
 
+[Start of Page](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)
 
 ## Reset a method to an earlier version
 * **Problem:**
