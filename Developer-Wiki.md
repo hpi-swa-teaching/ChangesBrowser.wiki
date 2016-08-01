@@ -38,10 +38,10 @@ CHBrowserLogic implements the logic functionalities for our CHBrowser. The follo
 
 ##CHChangeListModel
 
-CHChangeListModel provides same functionalities as the old changeList class from the old recover changes tool. Instead of opening a list it contains the changeRecords of the changesFile and give access to them. So no GUI anymore - that's why we call it -Model. The following methods provide the main-functionalities:
+CHChangeListModel is a subclass of the old ChangeList class of the old recover changes tool. Instead of opening a list it contains the changeRecords of the changesFile and gives access to them. So no GUI anymore - that's why we call it -Model. Also it is responsible for filtering the changes and keeping track of what is currently shown. The following methods provide the main-functionalities:
 
-* _initialize_: initializes the instance variables as OrderedCollections and the filter mode
-* _buildNewDisplayList_: writes the changerecord entries from the changesfile, which passes the choosen filter in the OrderedCollection displayList
+
+* _selectChangeRecords_: filters the shown changes through a filter block, similar to Collection>>select:. All shown changes are passed as arguments into the filter block. If it returns true they are kept, if it returns falls they are discarded.
 
 ##CHImageStateListModel
 
