@@ -30,4 +30,4 @@ That other information depends on its type:
 * `doIt` usually doesn't saves a timeStamp, but in `QUIT` and `SNAPSHOT` entries the time is encoded in the textuale representation. You can get it, by calling `CHChangesBrowserLogic extractTimeStampFrom:` and passing the `ChangeRecord`
 
 # How one can ue a `ChangeRecord`?
-You can call `fileIn` on it, to load it and its change into the image.
+You can call `fileIn` on it to load it and its change into the image.
