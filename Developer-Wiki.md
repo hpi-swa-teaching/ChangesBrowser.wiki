@@ -30,7 +30,7 @@ CHBrowserLogic implements the logic functionalities for our CHBrowser. The follo
 * _initialize_: initializes the CHBrowserLogic, therefore it passes the instance variables and creates new instance of CHChangeListModel
 * methods from _loading_ - category: loads all imagestate entries from changelog file and provides search function for these entries
 * methods from _updating_ - category: provide functionality to refresh and update the imagestate list
-* **all reset methods will soon be added here**
+* methods from _resetting_ and resetting itself is described here: [Resetting](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Resetting)
 
 
 
