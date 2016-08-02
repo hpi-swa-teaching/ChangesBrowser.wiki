@@ -8,10 +8,15 @@ Our tool provides serveral possibilities for resetting:
 # How does the resetting works in general?
 The functionality for reset the image is located in the CHBrowserLogic
 First of all, whenever a reset starts, it starts by calling `saveSnapshot`, to be able to reset to that `SNAPSHOT` if something went wrong, the user selected the wrong image state, ...
+
+Before a `ChangeRecord` is loaded (`fileIn`) into the image, it's checked, whether one can load it. Because there exists `ChangeRecord`s, that cannot be restored, like a `doIt` which represents a do-it as `self update` or something like this. Noone can determine, to which object the `self` belongs to.
+
 After a reset `refresh` is called, to update the view of the browser.
 
-# How does reset to image state works?
-`resetToSelectedVersion` resets the image to that `SNAPSHOT` which is currently selected in the browser. For that it uses `resetImageState:with:`
+# How does reset to image state work?
+`resetToSelectedVersion` resets the image to that `SNAPSHOT` (or `QUIT`) which is currently selected in the browser.
+Whenever in the following is stated "reset to the `SNAPSHOT` it could be a `QUIT` too."
+For that it uses `resetImageState:with:`
 
 The main method is `resetImageState:with:`. The first parameter is a `CHChangeListModel` which holds all changes that was made in the image (from the browserLogic you can get it by `self imageStateListModel getChangeListForSelectedImageState`).
 The second parameter is a `CHChangeListModel`, which holds all changes, which was made after this `SNAPSHOT`. This second information is needed to extract, what has to be done.
@@ -37,7 +42,7 @@ For that, the second parameter 'matchingVersions' holds all versions of this met
 
 After that, the browser is refreshed and the image is resetted.
 
-# How does reset to an arbitrary time works?
+# How does reset to an arbitrary time work?
 
 The main method is `resetToTime:`. The main idea behind it is, to reset to the nearest `SNAPSHOT` before the timeStamp given as the input parameter. After that, load all changes after that `SNAPSHOT` that are younger than the timeStamp.
 
@@ -51,3 +56,10 @@ The changes after that `SNAPSHOT` up to the given timeStamp is done by `resetCha
 
 In `resetChangesAfterStateUpTo:with:` the index of the `ChangeRecord` that is the last changeRecord younger than the given timeStamp is determined by calling `getIndexForTime:in:`.
 After that, every `ChangeRecord` with an index <= that maximum index is filed in.
+
+# How does restoring all unsaved changes work?
+
+The idea is, to get all unsaved changes and load them. The unsaved changes are still available in the `ChangeFile`, so that one can read them into a `CHChangeListModel`. This happens in `getChangeListForLatestImageState` (by `CHImageStateListModel`) by loading all changes after the last `SNAPSHOT`.
+
+This is correct, because if there are unsaved changes, the user only wants this changes and not unsaved changes from three days ago. Although, a normal user first restores unsaved changes, if he/she wants to keep them.
+If there are no unsaved changes, every change is repeated, so that the image state at the end of the "resetting" is the same.
