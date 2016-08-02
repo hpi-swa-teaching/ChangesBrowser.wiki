@@ -12,6 +12,7 @@ The second point is very important. The normal `ChangeList` opens a browser wind
 * `browseRecent:on:`
 * `browseRecentLogOn:`
 * `browseRecentLogOn:startingFrom:`
+
 All of the three functions provide similar functionalities:
 * `browseRecent:on:` gives the opportunity to read a arbitrary number of the last charackters of the file `ChangeFile` which is specified in the second parameter. From the readed string, changes (`ChangeRecords`) are extracted and loaded in a `CHChangeListModel`
 * `browseRecentLogOn:` gives the opportunity to read the whole `ChangeFile` which is specified in the parameter into the `CHChangeListModel`
