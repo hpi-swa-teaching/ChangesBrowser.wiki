@@ -1,5 +1,3 @@
-# Welcome to the User Wiki of our Changes Browser!
-
 This wiki explains how to use all the functions of our tool.
 
 ## General Explanations 
@@ -95,5 +93,3 @@ You can restore all changes which are not saved in the image by executing these 
 3. All changes which were done, but not saved to the image, are recovered.
 
 These are the core functions of our tool. We hope that it will simplify your usage of Squeak and spare you moments of frustration and sadness. If you are interested in the way our tool works just take a look at our **[Developer Wiki](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Developer-wiki)**.
-      
-[Home](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki)
