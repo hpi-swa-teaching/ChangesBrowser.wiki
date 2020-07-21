@@ -1,5 +1,3 @@
-# Welcome to the Developer Wiki for our Changes Browser Tool!
-
 ## CHBrowser
 
 CHBrowser implements the user interface of our tool. The following methods or method-categories provide the main-functionality:
