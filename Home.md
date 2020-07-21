@@ -1,6 +1,9 @@
-# Welcome to the Changes Browser Wiki!
+# Welcome to the ChangesReloaded Wiki!
 
-The Changes Browser tool can be used to undo changes to methods or classes in your squeak image and is planned to substitute or supplement the existing Recover Changes tool.
+Squeak's built-in "Recover Changes" tool (which can be found in <kbd>Extras</kbd> > <kbd>Recover Changes</kbd>) is really powerful.
+But it's pretty complicated, so the ChangesReloaded project attempts to create a tool that can be used to recover or undo changes to methods or classes in your Squeak image. It's planned to substitute or supplement the existing Recover Changes tool.
+
+Most people encounter the "Recover Changes" tool when their image crashed and they want to recover the lost changes. That's why, for now, the ChangesReloaded Browser focuses on this use case and simply offers a button to go back to the original tool when needed.
 
 ## How to use Changes Browser in your squeak image:
 
