@@ -1,5 +1,3 @@
-# The modified ChangeList: CHChangeListModel
-
 We created a subclass of `ChangeList`, to use it in a more flexible way. More information about the original `ChangeList` you find here: [ChangeList](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/ChangeList).
 
 Some of the main added features are:
