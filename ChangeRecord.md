@@ -1,9 +1,8 @@
-# What is a `ChangeRecord`?
 A `ChangeRecord` represents a single change or a 'do-it' in Squeak. A `ChangeRecord` is created after every change in the system, like saving a method, renaming a package, removing a class and even a 'do-it' creates such a `ChangeRecord`.
 
 When it is created, a textual form (a string representation) of it is appended to the `ChangeFile`.
 
-# What types can a `ChangeRecord` have?
+## What types can a `ChangeRecord` have?
 The type of the `ChangeRecord` is saved as a symbol in the instance variable type.
 
 There exists serveral types to represent serveral changes in the image:
@@ -18,7 +17,7 @@ The most important doIts:
 * "Subclass": Whenever you create or modify a subclass, a `ChangeRecord` with the following begin is created: "Superclass subclass: #Subclass"
 * "removeSelector": Whenever a method (selector) is removed from a class, a `ChangeRecord` with the following content is created: "Class removeSelector: #selector"
 
-# What is saved in a `ChangeRecord`?
+## What is saved in a `ChangeRecord`?
 Every `ChangeRecord` saves its position in the `ChangeFile` (in 'position') and the `ChangeFile` (in 'file')
 That other information depends on its type:
 * `method` and `classComment` always save a timeStamp (time and date) and the author (initials) in the instance variable 'stamp'
@@ -29,5 +28,5 @@ That other information depends on its type:
 * for `doIt` the instance variables 'class', 'category', 'meta' and 'stamp' are usually `nil`
 * `doIt` usually doesn't saves a timeStamp, but in `QUIT` and `SNAPSHOT` entries the time is encoded in the textuale representation. You can get it, by calling `CHChangesBrowserLogic extractTimeStampFrom:` and passing the `ChangeRecord`
 
-# How one can ue a `ChangeRecord`?
+## How one can use a `ChangeRecord`?
 You can call `fileIn` on it to load it and its change into the image.
