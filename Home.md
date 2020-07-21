@@ -5,6 +5,19 @@ But it's pretty complicated, so the ChangesReloaded project attempts to create a
 
 Most people encounter the "Recover Changes" tool when their image crashed and they want to recover the lost changes. That's why, for now, the ChangesReloaded Browser focuses on this use case and simply offers a button to go back to the original tool when needed.
 
-For more information we provide different wikis:
-* For **[Users](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/User-Wiki)**, where we explain how and in which cases you can use our tool. This is the wiki to go if you don't want to know how our tool works but still want to use it.
-* For **[Developers](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/Developer-wiki)**, where you will find several implementation details and explanations. This is the wiki to go if you want to understand how our tool works.
+---
+
+This repository contains two sub-projects:
+
+* The first attempt at a browser, the `CHBrowser`, located in the `Changes` package.
+* The second attempt at a browser, the `CRBrowser`, located in the `ChangesReloaded` package.
+
+## Why did we rewrite the browser?
+
+The design of the first tool is confusing to users. In user studies, we discovered that users simply want a list of all changes, possibly enhanced with some powerful filter options. There's no need to divide them into multiple image states.
+For the design, we were inspired by the Git Browser. Instead of selecting changes by clicking on them, we have an extra "pick/unpick" button for that, so you can select and view changes without changing the selection.
+
+## Wiki for the `CHBrowser`
+
+* For users, the [CHBrowser – User Wiki](https://github.com/hpi-swa-teaching/ChangesBrowser/wiki/CHBrowser-%E2%80%93-User-Wiki) explains how and in which cases you can use the `CHBrowser`. This is the wiki to go if you don't want to know the `CHBrowser` works but still want to use it.
+* For developers, the [CHBrowser – Developer Wiki](https://github.com/hpi-swa-teaching/ChangesBrowser/wiki/CHBrowser-%E2%80%93-Developer-Wiki) explains where you will find several implementation details and explanations. This is the wiki to go if you want to understand how the `CHBrowser` works.
