@@ -6,5 +6,5 @@ You can get it, by calling class methods, like `browseRecentLog` which gives you
 
 A normal `ChangeList` saves among other things the following:
 * The changes (as `ChangeRecords`) in an `OrderedCollection`, ordered by their position in the `ChangeFile` in the instance variable `changeList`
-* The textual representation of every change, which is shown in the browser, as an `OrderedCollection` with the same sorting as the changes (the point above) in the instance variable `changes`
+* The textual representation of every change, which is shown in the browser, as an `OrderedCollection` with the same sorting as the changes (the point above) in the instance variable `list`
 * The current selections. This is saved in an instance variable called `listSelections` which has the same order as the changes. If a changeEntry (e.g. the fifth) was selected by the user, the `listSelection` at the corresponding index (here: five) saves a `true`, otherwise a `false`.
