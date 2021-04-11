@@ -5,7 +5,7 @@ When it is created, a textual form (a string representation) of it is appended t
 ## What types can a `ChangeRecord` have?
 The type of the `ChangeRecord` is saved as a symbol in the instance variable type.
 
-There exists serveral types to represent serveral changes in the image:
+There exist serveral types to represent serveral changes in the image:
 * `method`: The change which is represented is a change on a method. This could be changing the implementation, creating it, changing the timeStamp...
 * `classComment`: Represents a class comment.
 * `doIt`: Could represent nearly everything else, like a SNAPSHOT, QUIT, removing a class, ...
