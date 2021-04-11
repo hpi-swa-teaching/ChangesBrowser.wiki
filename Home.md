@@ -10,7 +10,7 @@ This repository contains two sub-projects:
 * The first attempt at a browser, the `CHBrowser`, located in the `Changes` package. _(Legacy)_
 * The second attempt at a browser, the `CRBrowser`, located in the `ChangesReloaded` package.
 
-Both projects try to facilitate the workflow of the default "Recover Changes" tool. Most people encounter the "Recover Changes" tool when their image crashed and they want to recover the lost changes. The first attempt still offers a lot of features and is quite complicated for this most frequent use case. The ChangesReloaded Browser focuses on this use case and offers a button to go back to the `CHBrowser` if more features are needed.
+Both projects try to facilitate the workflow of the default "Recover Changes" tool. Most people encounter the "Recover Changes" tool when their image crashed and they want to recover the lost changes. The first attempt still offers a lot of features and is quite complicated for this most frequent use case. The ChangesReloaded Browser (`CRBrowser`) focuses on this use case and offers a button to go back to the `CHBrowser` if more features are needed.
 
 Yet, both projects are very distinct, regarding user experience and code base. `CRBrowser` is the more recent tool that wraps a the System's changes functionality (see package `System-Changes`) to facilitate its use. `CHBrowser` was developed before, but not continued.
 
