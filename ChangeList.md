@@ -1,4 +1,4 @@
-One of the basic means of changes in Squeak is the so-called `ChangeList`. The class is located in package `Tools-Changes` and provides different means for managing changes.
+One of the basic means of managing changes in Squeak is the so-called `ChangeList`. The class is located in package `Tools-Changes` and provides different means for managing changes. It is also the GUI for the "Recover Changes" dialog in Squeak.
 
 First of all, a `ChangeList` holds changes (`ChangeRecord`s, for more information see here: [ChangeRecord](https://github.com/HPI-SWA-Teaching/SWT16-Project-09/wiki/ChangeRecord)) for specific period. It can hold changes from the very beginning of the image or the changes for the last 3 hours.
 
