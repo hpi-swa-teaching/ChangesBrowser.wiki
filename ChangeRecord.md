@@ -18,7 +18,7 @@ The most important doIts:
 * "removeSelector": Whenever a method (selector) is removed from a class, a `ChangeRecord` with the following content is created: "Class removeSelector: #selector"
 
 ## What is saved in a `ChangeRecord`?
-Every `ChangeRecord` saves its position in the `ChangeFile` (in 'position') and the `ChangeFile` (in 'file')
+Every `ChangeRecord` saves its position in the `ChangeFile` (in 'position') and the `ChangeFile` (in 'file').  
 That other information depends on its type:
 * `method` and `classComment` always save a timeStamp (time and date) and the author (initials) in the instance variable 'stamp'
 * `method` and `classComment` always save their corresponding class in the instance variable 'class'
